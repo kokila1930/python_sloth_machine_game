@@ -10,7 +10,8 @@ SYMBOL_VALUE = {"A": 5, "B": 4, "C": 3, "D": 2}
 
 @app.route('/')
 def index():
-    return render_template('index.html')
+    return 
+render_template('index.html')
 
 @app.route('/spin', methods=['POST'])
 def spin():
